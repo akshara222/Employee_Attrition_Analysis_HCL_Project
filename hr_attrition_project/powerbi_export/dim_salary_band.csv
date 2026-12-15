@@ -1,0 +1,5 @@
+SalaryBandKey,SalaryBand,SortOrder
+1,Low (<3k),1
+2,Lower-Mid (3k-6k),2
+3,Upper-Mid (6k-10k),3
+4,High (10k+),4
